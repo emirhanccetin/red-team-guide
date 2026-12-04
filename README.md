@@ -15,10 +15,3 @@ Bu saha rehberi, **Siber Vatan** eğitim müfredatı ve bireysel laboratuvar ça
 ---
 
 
-
-
-### 🛠️ Kullanışlı OSINT Kaynakları ve Araçları
-- **Google Hacking Database (GHDB):** Exploit-DB üzerinde güncel dork arşivleri.
-- **Shodan / Censys:** İnternete açık cihaz, port ve servis arama motorları.
-- **crt.sh:** SSL/TLS sertifika kayıtları üzerinden alt alan adı (subdomain) tespiti.
-- **Wayback Machine:** Hedef sitenin geçmiş yıllardaki arşivlenmiş sürümlerini inceleme.
