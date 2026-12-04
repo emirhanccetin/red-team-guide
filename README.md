@@ -14,18 +14,6 @@ Bu saha rehberi, **Siber Vatan** eğitim müfredatı ve bireysel laboratuvar ça
 
 ---
 
-## 🗺️ Eğitim Müfredatı ve İlerleme Durumu
-
-| Sıra | Modül / Konu Başlığı | Odak Alanı | Durum |
-| :--- | :--- | :--- | :--- |
-| **01** | **OSINT & Google Dorking** | Pasif Bilgi Toplama, Arama Operatörleri | 🟡 Devam Ediyor |
-| **02** | **Aktif Keşif ve Ağ Taraması** | Nmap, Netdiscover, Servis Tespiti | ⚪ Planlandı |
-| **03** | **Web Uygulama Güvenliği** | OWASP Top 10, SQLi, XSS, Burp Suite, Gobuster | ⚪ Planlandı |
-| **04** | **Zafiyet Analizi ve İstismar** | Metasploit, Searchsploit, Ters Kabuk (Reverse Shell) | ⚪ Planlandı |
-| **05** | **Parola Saldırıları ve Kriptografi** | Hydra, John the Ripper, Hashcat | ⚪ Planlandı |
-| **06** | **Ağ Trafiği ve Log Analizi** | Wireshark, Paket İnceleme, 5651 Loglama Mantığı | ⚪ Planlandı |
-
----
 
 
 
